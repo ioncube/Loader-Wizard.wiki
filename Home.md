@@ -1,0 +1,1 @@
+Our Loader-Wizard GH project is waiting for us to add the current release copy of our Loader Wizard script. The Loader Wizard is also available from the [ionCube Loaders page](http://loaders.ioncube.com) and as part of Loader packages.
